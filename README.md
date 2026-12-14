@@ -1,4 +1,9 @@
-# absensi_karyawan
+# Smart Attendance App (Mobile Frontend)
+
+Aplikasi mobile absensi karyawan berbasis Flutter untuk Pengadilan Negeri Depok dengan fitur pemindaian QR Code, validasi lokasi GPS, dan bukti foto kehadiran.
+
+## 🔗 Repositori Terkait
+* **Backend API:** [smart-attendance-backend](https://github.com/MenZadi/smart-attendance-backend)
 
 A new Flutter project.
 
